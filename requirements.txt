@@ -1,0 +1,6 @@
+torch
+torchvision
+pillow
+streamlit
+google-genai
+python-dotenv
