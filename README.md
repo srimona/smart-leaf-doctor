@@ -1,6 +1,6 @@
 # 🌿 Smart Leaf Doctor
 
-An AI-powered tomato leaf disease diagnostic web app combining a locally trained **MobileNetV2 CNN** (`leaf_cnn.pth`) for fast visual classification with a **Gemini AI Agent** for structured, step-by-step plant care plans.
+An AI-powered TOMATO leaf disease diagnostic web app combining a locally trained **MobileNetV2 CNN** (`leaf_cnn.pth`) for fast visual classification with a **Gemini AI Agent** for structured, step-by-step plant care plans.
 
 🔗 **Live App:** [Open Smart Leaf Doctor](https://smart-leaf-doctor.streamlit.app/)
 
